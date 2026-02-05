@@ -53,6 +53,3 @@ These properties make CNNs especially suitable for image-based tasks.
 - Matplotlib
 
 ---
-
-## 📂 Project Structure
-
