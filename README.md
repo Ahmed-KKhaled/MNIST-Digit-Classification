@@ -6,7 +6,7 @@ The model achieves high accuracy by leveraging convolutional layers for feature 
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 The CNN architecture consists of:
 
@@ -23,7 +23,7 @@ This design allows the network to gradually extract spatial features while reduc
 
 ---
 
-## 📊 Results
+## Results
 
 - **Training Accuracy:** ~99%
 - **Test Accuracy:** **98.7%**
@@ -32,7 +32,7 @@ The model generalizes well on unseen test data.
 
 ---
 
-## 🚀 Why CNN instead of Fully Connected Networks?
+##  Why CNN instead of Fully Connected Networks?
 
 Unlike fully connected neural networks, CNNs:
 - Preserve spatial information in images
@@ -44,12 +44,10 @@ These properties make CNNs especially suitable for image-based tasks.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - PyTorch
 - Torchvision
 - NumPy
 - Matplotlib
-
----
